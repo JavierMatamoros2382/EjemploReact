@@ -1,0 +1,165 @@
+/* Reset básico */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, sans-serif;
+}
+
+/* Contenedor del formulario */
+.form-container {
+  max-width: 800px;
+  margin: 2rem auto;
+  background-color: #f9fafb; /* bg-gray-50 */
+  padding: 2rem;
+  border-radius: 0.75rem; /* rounded-xl */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* shadow-md */
+}
+
+/* Título */
+.form-container h2 {
+  font-size: 1.5rem; /* text-xl */
+  font-weight: 700;  /* font-bold */
+  margin-bottom: 1.5rem;
+  color: #1f2937; /* text-gray-800 */
+  text-align: center;
+}
+
+/* Labels */
+.form-container label {
+  display: block;
+  font-size: 0.875rem; /* text-sm */
+  font-weight: 600;    /* font-medium */
+  color: #374151;      /* text-gray-700 */
+  margin-bottom: 0.5rem;
+}
+
+/* Inputs */
+.form-container input,
+.form-container select,
+.form-container textarea {
+  width: 100%;
+  padding: 0.5rem 0.75rem; /* px-3 py-2 */
+  border: 1px solid #d1d5db; /* border-gray-300 */
+  border-radius: 0.5rem; /* rounded-lg */
+  background-color: #fff;
+  margin-bottom: 1rem;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-container input:focus,
+.form-container select:focus,
+.form-container textarea:focus {
+  outline: none;
+  border-color: #3b82f6; /* border-blue-500 */
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.4); /* ring-blue-400 */
+}
+
+/* Botón */
+.form-container button {
+  width: 100%;
+  background-color: #3b82f6; /* bg-blue-500 */
+  color: white;
+  font-weight: 600;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.form-container button:hover {
+  background-color: #2563eb; /* hover:bg-blue-600 */
+}
+
+.form-container button:active {
+  transform: scale(0.97);
+}
+
+/* Contenedor de la tabla */
+.table-container {
+  max-width: 800px;
+  margin: 2rem auto;
+  overflow-x: auto; /* scroll horizontal en pantallas pequeñas */
+  background-color: #ffffff;
+  border-radius: 0.75rem; /* rounded-xl */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* shadow-md */
+}
+
+/* Estilos de la tabla */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+  color: #374151; /* text-gray-700 */
+}
+
+/* Encabezados */
+.table thead {
+  background-color: #f3f4f6; /* bg-gray-100 */
+}
+
+.table th {
+  text-align: left;
+  font-weight: 600;
+  padding: 0.75rem 1rem;
+  border-bottom: 2px solid #e5e7eb; /* border-gray-200 */
+  color: #111827; /* text-gray-900 */
+}
+
+/* Filas */
+.table td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #e5e7eb; /* border-gray-200 */
+}
+
+/* Filas alternadas */
+.table tbody tr:nth-child(even) {
+  background-color: #f9fafb; /* bg-gray-50 */
+}
+
+/* Hover */
+.table tbody tr:hover {
+  background-color: #e0f2fe; /* bg-sky-100 */
+  transition: background-color 0.2s;
+}
+
+/* Botón dentro de la tabla */
+.table button {
+  background-color: #ef4444; /* bg-red-500 */
+  color: white;
+  font-size: 0.85rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: 0.375rem; /* rounded-md */
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.table button:hover {
+  background-color: #dc2626; /* hover:bg-red-600 */
+}
+
+/* .card{
+  background-color:rgb(156, 194, 228);
+  padding: 10px 30px;
+  border-radius: 10px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  max-width: 800px;
+  margin: 20px auto;
+  box-shadow: 0 4px 12px black;
+}
+
+.cajaPrincipal{
+  display: flex;
+  justify-content: space-around;
+  
+}
+
+.caja{
+  width: 180px;
+}
+
+.filter{
+  margin: 20px 0px;
+} */

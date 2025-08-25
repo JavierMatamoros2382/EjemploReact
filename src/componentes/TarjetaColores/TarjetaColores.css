@@ -1,0 +1,26 @@
+.caja-azul {
+  background-color: blue;
+  height: 80px;
+  width: 80px;
+  border-radius: 50%;
+  margin: 0 auto 20px;
+  border: 4px solid #fff;
+}
+
+.caja-blanca {
+  background-color: white;
+  height: 80px;
+  width: 80px;
+  border-radius: 50%;
+  margin: 0 auto 20px;
+  border: 4px solid #fff;
+}
+
+.caja-gris {
+  background-color: gray;
+  height: 80px;
+  width: 80px;
+  border-radius: 50%;
+  margin: 0 auto 20px;
+  border: 4px solid #fff;
+}
